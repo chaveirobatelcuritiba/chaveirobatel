@@ -1,0 +1,16 @@
+{
+  "name": "Chaveiro Batel — Chaveiro 24h em Curitiba",
+  "short_name": "Chaveiro Batel",
+  "description": "Chaveiro em Curitiba desde 1969. Emergências 24 horas, abertura de carros, portas e cofres, fechaduras digitais.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08080a",
+  "theme_color": "#08080a",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/assets/img/logo.webp", "sizes": "any", "type": "image/webp", "purpose": "any" }
+  ]
+}
